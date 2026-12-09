@@ -9,7 +9,7 @@ window.SDFLEAP_DATA = {
     ],
     affiliations: [
       { id: "1", name: "The University of Tokyo" },
-      { id: "2", name: "Microsoft Research Asia" }
+      { id: "2", name: "Microsoft Research Asia Tokyo" }
     ],
     heroCaption: "**SDFleap** starts from a coarse closed mesh and reconstructs sharp meshes with sub-millimeter accuracy in minutes, recovering *small scales, thin carved lines, and sharp edges*.",
     paperUrl: "https://arxiv.org/abs/2612.08739",
