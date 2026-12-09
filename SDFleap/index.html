@@ -3,38 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SDFleap</title>
-  <meta name="description" content="SDFleap project page, coming soon.">
+  <title>SDFleap: Neural SDF Just Needs a Good Start</title>
+  <meta name="description" content="From photos, SDFleap starts a neural SDF with a coarse closed mesh built from predicted depth and reaches a sharp surface in minutes.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SDFleap: Neural SDF Just Needs a Good Start">
+  <meta property="og:description" content="A neural SDF that starts from a coarse closed mesh is sharp in minutes.">
+  <meta property="og:image" content="https://ilia-chelak.github.io/SDFleap/assets/og-preview.png">
+  <meta property="og:image:alt" content="Dragon mesh from Skoltech3D reconstructed by SDFleap">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SDFleap: Neural SDF Just Needs a Good Start">
+  <meta name="twitter:description" content="A neural SDF that starts from a coarse closed mesh is sharp in minutes.">
+  <meta name="twitter:image" content="https://ilia-chelak.github.io/SDFleap/assets/og-preview.png">
   <meta name="theme-color" content="#FFFFFF">
-  <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon/favicon.png">
-  <link rel="apple-touch-icon" href="../assets/favicon/apple-touch-icon.png">
-  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter.woff2" crossorigin>
-  <link rel="stylesheet" href="../style/index.css">
-  <style>
-    body { display: flex; flex-direction: column; min-height: 100vh; }
-    .soon { flex: 1; display: flex; align-items: center; padding-block: var(--band); text-align: center; }
-    .wordmark {
-      margin: 0;
-      font-size: clamp(3rem, 2rem + 5vw, 5rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.03em;
-      background: linear-gradient(100deg, #D96206 0%, #D73C62 50%, #694DC7 100%);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-    }
-    .soon .role { margin-top: 14px; }
-    .back { margin: 28px 0 0; }
-  </style>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='47' font-size='80' text-anchor='middle' dominant-baseline='central'%3E%F0%9F%90%B8%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/hero/hero_fine.webp">
+  <link rel="stylesheet" href="styles-common.css">
+  <link rel="stylesheet" href="styles-sphere.css">
 </head>
 <body>
-  <main class="soon">
-    <div class="inner">
-      <h1 class="wordmark">SDFleap</h1>
-      <p class="role">Project page coming soon.</p>
-      <p class="back"><a href="../">Ilia Chelak's homepage</a></p>
-    </div>
-  </main>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <footer class="footer">
-    <p>© 2026 Ilia Chelak</p>
-  </footer>
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f6423a9c26844af38bda3bc669c293c5"}'></script><!-- End Cloudflare Web Analytics -->
+  <div id="app-root">
+    <main id="main-content" class="noscript-fallback">
+      <h1>SDFleap: Neural SDF Just Needs a Good Start</h1>
+      <p>Ilia Chelak, Yoichi Sato, Yasuyuki Matsushita. The University of Tokyo, Microsoft Research Asia.</p>
+      <p>Neural SDFs recover fine detail from photos, but starting from a sphere takes hours. SDFleap starts with a coarse closed mesh built from predicted depth and reaches a sharp surface in minutes.</p>
+      <p><a href="https://arxiv.org/abs/2612.08739">Paper on arXiv</a> · <a href="https://github.com/ilia-chelak/SDFleap">Code on GitHub</a></p>
+      <img src="assets/hero/hero_fine.webp" alt="Dragon mesh reconstructed by SDFleap" width="2189" height="1529">
+      <p>The comparisons, the method explanation and the result tables need JavaScript.</p>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
